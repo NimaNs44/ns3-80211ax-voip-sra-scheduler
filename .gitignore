@@ -1,0 +1,22 @@
+# Local backups, older drafts, and third-party papers (excluded from GitHub)
+archive/
+
+# Office & archive bundles
+*.docx
+*.zip
+
+# NS-3 build & temporary outputs
+build/
+cmake-cache/
+*.o
+*.so
+*.out
+*.pcap
+*.tr
+*.xml
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
